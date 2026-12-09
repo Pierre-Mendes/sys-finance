@@ -25,7 +25,7 @@ jobs:
 
       - name: PR Agent Action
         if: env.HAS_OPENAI_KEY == 'true'
-        uses: Codium-ai/pr-agent@330f0813b5fe0d1f54b794077c2d02aa85a1fb63 # main
+        uses: Codium-ai/pr-agent@c5af43a14fc9830574e37edce3b7a85a31d68555 # main
         env:
           OPENAI_KEY: ${{ secrets.OPENAI_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
